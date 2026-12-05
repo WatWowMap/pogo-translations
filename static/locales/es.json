@@ -9374,6 +9374,8 @@
   "quest_title_stats_increased_string_key_singular": "¡La estadística de %{amount_0} ha aumentado!",
   "quest_title_steel_poi_spin_plural": "Da vueltas a %{amount_0} Poképaradas diferentes con temática de tipo Acero",
   "quest_title_steel_poi_spin_singular": "Da vueltas a 1 Poképarada con temática de tipo Acero",
+  "quest_title_summer_splash_2026_spin_campaign_plural": "Da vueltas a %{amount_0} Poképaradas o Gimnasios de Chapuzón estival",
+  "quest_title_summer_splash_2026_spin_campaign_singular": "Da vueltas a una Poképarada o Gimnasio de Chapuzón estival",
   "quest_title_time_left_plural_day_hour_plural": "Termina en %{amount_0} días y %{amount_1} horas",
   "quest_title_time_left_plural_day_hour_singular": "Termina en %{amount_0} días y %{amount_1} hora",
   "quest_title_time_left_plural_hour_minute_plural": "Termina en %{amount_0} horas y %{amount_1} minutos",

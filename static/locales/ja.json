@@ -10652,6 +10652,8 @@
   "quest_title_stats_increased_string_key_singular": "%{amount_0}を鍛えた！",
   "quest_title_steel_poi_spin_plural": "違うはがねタイプテーマのポケストップ%{amount_0}個を回す",
   "quest_title_steel_poi_spin_singular": "ハガネタイプテーマのポケストップを回す",
+  "quest_title_summer_splash_2026_spin_campaign_plural": "サマースプラッシュのポケストップ・ジムを%{amount_0}個回す",
+  "quest_title_summer_splash_2026_spin_campaign_singular": "サマースプラッシュのポケストップ・ジムを回す",
   "quest_title_time_left_plural_day_hour_plural": "終了まであと%{amount_0}日と%{amount_1}時間",
   "quest_title_time_left_plural_day_hour_singular": "終了まであと%{amount_0}日と%{amount_1}時間",
   "quest_title_time_left_plural_hour_minute_plural": "終了まであと%{amount_0}時間と%{amount_1}分",

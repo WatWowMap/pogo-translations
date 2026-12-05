@@ -9373,6 +9373,8 @@
   "quest_title_stats_increased_string_key_singular": "Wert von %{amount_0} wurde erhöht!",
   "quest_title_steel_poi_spin_plural": "Drehe %{amount_0} verschiedene Stahl-PokéStops.",
   "quest_title_steel_poi_spin_singular": "Drehe einen Stahl-PokéStop.",
+  "quest_title_summer_splash_2026_spin_campaign_plural": "Drehe %{amount_0} Sommerplatscher-PokéStops oder -Arenen.",
+  "quest_title_summer_splash_2026_spin_campaign_singular": "Drehe 1 Sommerplatscher-PokéStop oder -Arena.",
   "quest_title_time_left_plural_day_hour_plural": "Endet in %{amount_0} Tagen und %{amount_1} Stunden",
   "quest_title_time_left_plural_day_hour_singular": "Endet in %{amount_0} Tagen und %{amount_1} Stunde",
   "quest_title_time_left_plural_hour_minute_plural": "Endet in %{amount_0} Stunden und %{amount_1} Minuten",

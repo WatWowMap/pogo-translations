@@ -10645,6 +10645,8 @@
   "quest_title_stats_increased_string_key_singular": "Stat augmentée pour %{amount_0} !",
   "quest_title_steel_poi_spin_plural": "Fais tourner %{amount_0} PokéStops différents sur le thème des Pokémon de type Acier",
   "quest_title_steel_poi_spin_singular": "Fais tourner un PokéStop sur le thème des Pokémon de type Acier",
+  "quest_title_summer_splash_2026_spin_campaign_plural": "Faire tourner %{amount_0} PokéStops ou une Arènes Baignade estivale",
+  "quest_title_summer_splash_2026_spin_campaign_singular": "Faire tourner un PokéStop ou une Arène Baignade estivale",
   "quest_title_time_left_plural_day_hour_plural": "Se termine dans %{amount_0} jours et %{amount_1} heures",
   "quest_title_time_left_plural_day_hour_singular": "Se termine dans %{amount_0} jours et %{amount_1} heure",
   "quest_title_time_left_plural_hour_minute_plural": "Se termine dans %{amount_0} heures et %{amount_1} minutes",

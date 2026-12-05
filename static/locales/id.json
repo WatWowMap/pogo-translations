@@ -9374,6 +9374,8 @@
   "quest_title_stats_increased_string_key_singular": "Statistik %{amount_0} meningkat!",
   "quest_title_steel_poi_spin_plural": "Putar %{amount_0} PokéStop bertema tipe Logam yang berbeda",
   "quest_title_steel_poi_spin_singular": "Putar PokéStop bertema tipe Logam",
+  "quest_title_summer_splash_2026_spin_campaign_plural": "Putar %{amount_0} PokéStop atau Gym Gebyuran Musim Panas",
+  "quest_title_summer_splash_2026_spin_campaign_singular": "Putar PokéStop atau Gym Gebyuran Musim Panas",
   "quest_title_time_left_plural_day_hour_plural": "Berakhir dalam %{amount_0} hari %{amount_1} jam",
   "quest_title_time_left_plural_day_hour_singular": "Berakhir dalam %{amount_0} hari %{amount_1} jam",
   "quest_title_time_left_plural_hour_minute_plural": "Berakhir dalam %{amount_0} jam %{amount_1} menit",

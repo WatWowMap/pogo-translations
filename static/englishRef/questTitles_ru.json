@@ -2580,6 +2580,8 @@
   "{{amount_0}}’s stat increased!": "Была повышена характеристика Покемона: {{amount_0}}!",
   "Spin {{amount_0}} different Steel type–themed PokéStops": "Покрути разные тематические Покестопы типа Сталь ×{{amount_0}}",
   "Spin a Steel type–themed PokéStop": "Покрути 1 тематический Покестоп типа Сталь",
+  "Spin {{amount_0}} Summer Splash PokéStops or Gyms": "Покрути Покестопы или Гимы Летний Всплеск ×{{amount_0}}",
+  "Spin a Summer Splash PokéStop or Gym": "Покрути Покестоп или Гим Летний Всплеск",
   "Ends in {{amount_0}} days and {{amount_1}} hours": "Заканчивается через {{amount_0}} дн. и {{amount_1}} ч.",
   "Ends in {{amount_0}} days and {{amount_1}} hour": "Заканчивается через {{amount_0}} дн. и {{amount_1}} час",
   "Ends in {{amount_0}} hours and {{amount_1}} minutes": "Заканчивается через {{amount_0}} ч. и {{amount_1}} мин.",

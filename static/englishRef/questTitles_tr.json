@@ -2580,6 +2580,8 @@
   "{{amount_0}}’s stat increased!": "{{amount_0}} istatistiği yükseldi!",
   "Spin {{amount_0}} different Steel type–themed PokéStops": "Çelik türü temalı {{amount_0}} farklı PokéDurak döndürün",
   "Spin a Steel type–themed PokéStop": "Çelik türü temalı bir PokéDurak döndürün",
+  "Spin {{amount_0}} Summer Splash PokéStops or Gyms": "{{amount_0}} Yaza Cuppadak Dalış PokéDurağı veya spor salonu döndürün",
+  "Spin a Summer Splash PokéStop or Gym": "Bir Yaza Cuppadak Dalış PokéDurağı veya spor salonu döndürün",
   "Ends in {{amount_0}} days and {{amount_1}} hours": "{{amount_0}} gün {{amount_1}} saat sonra sona erecek",
   "Ends in {{amount_0}} days and {{amount_1}} hour": "{{amount_0}} gün {{amount_1}} saat sonra sona erecek",
   "Ends in {{amount_0}} hours and {{amount_1}} minutes": "{{amount_0}} saat {{amount_1}} dakika sonra sona erecek",

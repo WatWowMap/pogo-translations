@@ -2580,6 +2580,8 @@
   "{{amount_0}}’s stat increased!": "¡La estadística de {{amount_0}} ha aumentado!",
   "Spin {{amount_0}} different Steel type–themed PokéStops": "Da vueltas a {{amount_0}} Poképaradas diferentes con temática de tipo Acero",
   "Spin a Steel type–themed PokéStop": "Da vueltas a 1 Poképarada con temática de tipo Acero",
+  "Spin {{amount_0}} Summer Splash PokéStops or Gyms": "Da vueltas a {{amount_0}} Poképaradas o Gimnasios de Chapuzón estival",
+  "Spin a Summer Splash PokéStop or Gym": "Da vueltas a una Poképarada o Gimnasio de Chapuzón estival",
   "Ends in {{amount_0}} days and {{amount_1}} hours": "Termina en {{amount_0}} días y {{amount_1}} horas",
   "Ends in {{amount_0}} days and {{amount_1}} hour": "Termina en {{amount_0}} días y {{amount_1}} hora",
   "Ends in {{amount_0}} hours and {{amount_1}} minutes": "Termina en {{amount_0}} horas y {{amount_1}} minutos",

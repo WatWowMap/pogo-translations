@@ -2580,6 +2580,8 @@
   "{{amount_0}}’s stat increased!": "{{amount_0}}を鍛えた！",
   "Spin {{amount_0}} different Steel type–themed PokéStops": "違うはがねタイプテーマのポケストップ{{amount_0}}個を回す",
   "Spin a Steel type–themed PokéStop": "ハガネタイプテーマのポケストップを回す",
+  "Spin {{amount_0}} Summer Splash PokéStops or Gyms": "サマースプラッシュのポケストップ・ジムを{{amount_0}}個回す",
+  "Spin a Summer Splash PokéStop or Gym": "サマースプラッシュのポケストップ・ジムを回す",
   "Ends in {{amount_0}} days and {{amount_1}} hours": "終了まであと{{amount_0}}日と{{amount_1}}時間",
   "Ends in {{amount_0}} days and {{amount_1}} hour": "終了まであと{{amount_0}}日と{{amount_1}}時間",
   "Ends in {{amount_0}} hours and {{amount_1}} minutes": "終了まであと{{amount_0}}時間と{{amount_1}}分",

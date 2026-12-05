@@ -9374,6 +9374,8 @@
   "quest_title_stats_increased_string_key_singular": "%{amount_0}’s stat increased!",
   "quest_title_steel_poi_spin_plural": "Spin %{amount_0} different Steel type–themed PokéStops",
   "quest_title_steel_poi_spin_singular": "Spin a Steel type–themed PokéStop",
+  "quest_title_summer_splash_2026_spin_campaign_plural": "Spin %{amount_0} Summer Splash PokéStops or Gyms",
+  "quest_title_summer_splash_2026_spin_campaign_singular": "Spin a Summer Splash PokéStop or Gym",
   "quest_title_time_left_plural_day_hour_plural": "Ends in %{amount_0} days and %{amount_1} hours",
   "quest_title_time_left_plural_day_hour_singular": "Ends in %{amount_0} days and %{amount_1} hour",
   "quest_title_time_left_plural_hour_minute_plural": "Ends in %{amount_0} hours and %{amount_1} minutes",

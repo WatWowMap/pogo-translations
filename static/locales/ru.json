@@ -11535,6 +11535,8 @@
   "quest_title_steel_poi_spin_plural": "Покрути разные тематические Покестопы типа Сталь ×%{amount_0}",
   "quest_title_steel_poi_spin_singular": "Покрути 1 тематический Покестоп типа Сталь",
   "quest_title_streak_format": "%{amount_0}-Й ДЕНЬ ПОДРЯД!",
+  "quest_title_summer_splash_2026_spin_campaign_plural": "Покрути Покестопы или Гимы Летний Всплеск ×%{amount_0}",
+  "quest_title_summer_splash_2026_spin_campaign_singular": "Покрути Покестоп или Гим Летний Всплеск",
   "quest_title_supereffective_charge_plural": "Используй суперэффективную заряженную атаку x%{amount_0}",
   "quest_title_supereffective_charge_singular": "Используй суперэффективную заряженную атаку",
   "quest_title_swabt_catch_b": "Поймай %{amount_0} Сваблу",

@@ -9374,6 +9374,8 @@
   "quest_title_stats_increased_string_key_singular": "%{amount_0} istatistiği yükseldi!",
   "quest_title_steel_poi_spin_plural": "Çelik türü temalı %{amount_0} farklı PokéDurak döndürün",
   "quest_title_steel_poi_spin_singular": "Çelik türü temalı bir PokéDurak döndürün",
+  "quest_title_summer_splash_2026_spin_campaign_plural": "%{amount_0} Yaza Cuppadak Dalış PokéDurağı veya spor salonu döndürün",
+  "quest_title_summer_splash_2026_spin_campaign_singular": "Bir Yaza Cuppadak Dalış PokéDurağı veya spor salonu döndürün",
   "quest_title_time_left_plural_day_hour_plural": "%{amount_0} gün %{amount_1} saat sonra sona erecek",
   "quest_title_time_left_plural_day_hour_singular": "%{amount_0} gün %{amount_1} saat sonra sona erecek",
   "quest_title_time_left_plural_hour_minute_plural": "%{amount_0} saat %{amount_1} dakika sonra sona erecek",

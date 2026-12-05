@@ -2580,6 +2580,8 @@
   "{{amount_0}}’s stat increased!": "{{amount_0}}(을)를 단련했다!",
   "Spin {{amount_0}} different Steel type–themed PokéStops": "다른 강철타입 테마 포켓스톱을 {{amount_0}}개 돌린다",
   "Spin a Steel type–themed PokéStop": "강철타입 테마 포켓스톱을 1개 돌린다",
+  "Spin {{amount_0}} Summer Splash PokéStops or Gyms": "서머 스플래시 포켓스톱 또는 체육관을 {{amount_0}}개 돌린다",
+  "Spin a Summer Splash PokéStop or Gym": "서머 스플래시 포켓스톱 또는 체육관을 돌린다",
   "Ends in {{amount_0}} days and {{amount_1}} hours": "종료까지 앞으로 {{amount_0}}일 {{amount_1}}시간",
   "Ends in {{amount_0}} days and {{amount_1}} hour": "종료까지 {{amount_0}}일 {{amount_1}}시간",
   "Ends in {{amount_0}} hours and {{amount_1}} minutes": "종료까지 앞으로 {{amount_0}}시간 {{amount_1}}분",

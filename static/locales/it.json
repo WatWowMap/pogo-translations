@@ -9374,6 +9374,8 @@
   "quest_title_stats_increased_string_key_singular": "Statistica di %{amount_0} migliorata!",
   "quest_title_steel_poi_spin_plural": "Fai girare i dischi di %{amount_0} diversi Pokéstop a tema Pokémon di tipo Acciaio",
   "quest_title_steel_poi_spin_singular": "Fai girare il disco di un Pokéstop a tema Pokémon di tipo Acciaio",
+  "quest_title_summer_splash_2026_spin_campaign_plural": "Fai girare %{amount_0} dischi di Pokéstop o Palestre dell’evento “Guizzi d’estate”",
+  "quest_title_summer_splash_2026_spin_campaign_singular": "Fai girare il disco di un Pokéstop o una Palestra dell’evento “Guizzi d’estate”",
   "quest_title_time_left_plural_day_hour_plural": "Termina fra %{amount_0} giorni e %{amount_1} ore",
   "quest_title_time_left_plural_day_hour_singular": "Termina fra %{amount_0} giorni e %{amount_1} ora",
   "quest_title_time_left_plural_hour_minute_plural": "Termina fra %{amount_0} ore e %{amount_1} minuti",

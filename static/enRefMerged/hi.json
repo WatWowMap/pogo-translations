@@ -7506,6 +7506,8 @@
   "{{amount_0}}’s stat increased!": "{{amount_0}} का आँकड़ा बढ़ा!",
   "Spin {{amount_0}} different Steel type–themed PokéStops": "स्टील टाइप-थीम वाले {{amount_0}} अलग-अलग पोकेस्टॉप स्पिन करें",
   "Spin a Steel type–themed PokéStop": "स्टील टाइप थीम वाला पोकेस्टॉप स्पिन करें",
+  "Spin {{amount_0}} Summer Splash PokéStops or Gyms": "समर स्प्लैश के {{amount_0}} पोकेस्टॉप या जिम स्पिन करें",
+  "Spin a Summer Splash PokéStop or Gym": "समर स्प्लैश के किसी पोकेस्टॉप या जिम को स्पिन करें",
   "Ends in {{amount_0}} days and {{amount_1}} hours": "{{amount_0}} दिन और {{amount_1}} घंटे में खत्म हो रहा है",
   "Ends in {{amount_0}} days and {{amount_1}} hour": "{{amount_0}} दिन और {{amount_1}} घंटे में खत्म हो रहा है",
   "Ends in {{amount_0}} hours and {{amount_1}} minutes": "{{amount_0}} घंटे {{amount_1}} मिनट में खत्म हो रहा है",
