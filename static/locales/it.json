@@ -7584,6 +7584,7 @@
   "quest_title_quest_defeat_fighting_type_raid_singular": "Sconfiggi un boss del raid di tipo Lotta",
   "quest_title_quest_defeat_flying_type_raid_singular": "Sconfiggi un boss del raid di tipo Volante",
   "quest_title_quest_defeat_ghost_fire_type_raid_singular": "Sconfiggi un boss dei raid di tipo Fuoco o Spettro",
+  "quest_title_quest_defeat_ice_ghost_type_raid_singular": "Sconfiggi un boss dei raid di tipo Ghiaccio o Spettro",
   "quest_title_quest_defeat_jessie_james_plural": "Sconfiggi Jessie o James %{amount_0} volte",
   "quest_title_quest_defeat_mega_dragonite_singular": "Sconfiggi MegaDragonite",
   "quest_title_quest_defeat_mega_falinks_singular": "Sconfiggi MegaFalinks",
